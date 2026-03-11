@@ -8,7 +8,9 @@ app.use(express.static(__dirname));
 app.get("/", (req, res) => {
     res.sendFile(path.join(__dirname, "index.html"));
 });
-
+app.get("/flowers",(req,res) => {
+    res.json(["rose","tulip","lily"]);
+});    
 const PORT = 3000;
 
 app.listen(PORT, () => {
